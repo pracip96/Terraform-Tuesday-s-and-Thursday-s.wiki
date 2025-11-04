@@ -1,0 +1,1 @@
+Statefile helps terraform to track resources on Cloud by having the details of current state, known state, metadata etc, so that whenever a small update is committed, tf just updates the resource in-place, instead of deleting and creating the resource.
