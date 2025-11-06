@@ -1,0 +1,2 @@
+We can go for terraform community however we need to take care of remote backend and avoid infra drift by disabling access on cloud.
+Also, if we do not have cloud, we can use hashicorp terraform cloud or hashicorp consul for the state file storage.
